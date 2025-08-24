@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" type="x-icon" href="image/icon.png">
+    <title>Music Player</title>
+    <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css"
+    />
+     <link href="https://fonts.googleapis.com/css?family=RobotoDraft:400,500,700,400italic" rel="stylesheet" type="text/css">
+     
+
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">.
+
+
+
+    <!-- css links -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <style>
+
+  body{
+    background-image: url('bg2.gif');
+    background-repeat: no-repeat;
+  
+    background-size: cover;
+   
+    height: 100vh;
+  }
+  </style>
+  
+  <body>
+    <div class="player">
+  <div class="cover"></div>
+  <nav>
+    <div class="left">
+      <i class="material-icons">menu</i>
+      <h6>Music Playlist</h6>
+    </div>
+    <div class="right">
+      <i class="material-icons search">search</i>
+      <i class="material-icons">queue_music</i>
+    </div>
+  </nav>
+  
+  <div class="player-ui">
+    <div class="music-info">
+      Rises to the Moon</div>
+  
+  <div class="small">
+    <div class="artist-info">
+      Liana Flores
+    </div>
+</div>
+    <div class="progress">
+  <div class="current-time icon-color">00:00</div>
+  <input type="range" min="0" max="100" value="0" class="music-slider" />
+  <div class="total-duration icon-color">00:00</div>
+</div>
+
+    <div class="controls">
+        <div class="previous-btn-wrapper">
+              <i class="fa fa-step-backward fa-2x"></i>
+            </div>
+            <!-- play pause button -->
+            <div class="play-pause-btn-wrapper">
+              <i class="fa fa-play-circle fa-5x"></i>
+            </div>
+            <!-- next button -->
+            <div class="next-btn-wrapper">
+              <i class="fa fa-step-forward fa-2x"></i>
+            </div>
+    </div>
+  </div>
+  <div class="btn">
+  <div class="fa-volume-up">
+    <i class="fa fa-volume-up icon-color"></i> 
+  </div>
+  <!-- volume range tracker -->
+  <div class="volume-range">
+    <input
+      type="range"
+      min="1"
+      max="100"
+      value="50"
+      class="volume-slider"
+    />
+  </div>
+</div>
+
+  
+  <div class="music">
+    
+  </div>
+</div>
+
+
+
+    <!-- script files -->
+    <script src="./js/utils.js"></script>
+    <script src="./js/doubleLinkedList.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
